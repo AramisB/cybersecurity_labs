@@ -1,0 +1,29 @@
+# Ignore sensitive files
+flags.txt
+credentials.txt
+*.key
+*.pem
+
+# Ignore temporary files
+*.tmp
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore any executables or binaries
+*.exe
+*.bin
+
+# Ignore virtual environments
+venv/
+__pycache__/
+
+# Ignore any large files or dumps
+*.pcap
+*.dump
